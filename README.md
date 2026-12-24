@@ -1,5 +1,20 @@
 # Koi Neural Explorer · 鲤·神经探索
 
+## Data Provenance & Independence Disclaimer
+
+> **100% Independent Personal Open-Source Project · Strictly Non-Clinical**
+>
+> - This repository is an independent personal educational and research-visualization project created solely for academic study and interactive portfolio demonstration.
+> - **Zero proprietary, employer, company, institutional, clinical, or patient data** is used anywhere in this repository, its datasets, or its demos.
+> - All content is compiled exclusively from **public open-source literature, published academic benchmarks, open anatomical templates (FreeSurfer `fsaverage5`), and schematic educational coordinates**.
+> - **Strictly non-clinical:** Not intended for medical diagnosis, treatment, or clinical decision-making.
+>
+> **Public Data & Reference Sources:**
+> - Meta FAIR Universal Brain 3D Walkthrough: https://aidemos.atmeta.com/universal-brain/blog/
+> - Meta FAIR Universal Brain GitHub (MIT): https://github.com/facebookresearch/universal-brain
+> - Meta FAIR Pretrained Weights on Hugging Face (CC BY-NC 4.0): https://huggingface.co/facebook/universal-brain-base
+> - FreeSurfer `fsaverage5` open educational cortical surface template
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-2E6F73.svg)](LICENSE)
 [![Upstream code: MIT](https://img.shields.io/badge/Upstream_code-MIT-1E3F44.svg)](https://github.com/facebookresearch/universal-brain/blob/main/LICENSE)
 [![Upstream weights: CC BY-NC 4.0](https://img.shields.io/badge/Upstream_weights-CC_BY--NC_4.0-9E7D3E.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
